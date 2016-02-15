@@ -1,5 +1,5 @@
 * **Date:** 21. March 2016
-* **Location:**
+* **Location:** Sitewards
 * **Speakers:**
  * 
  * 
